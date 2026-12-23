@@ -11,7 +11,7 @@ Esta copia antigua tiene dos columnas enteras.
 ¿Y el original? Solo las bases, justo en los bordes.
 
 4
-00:00:08,419 --> 00:00:09,924
+00:00:08,419 --> 00:00:10,019
 Así que decían que la habían serrado.
 
 5
@@ -23,5 +23,5 @@ Pero en 2004 la examinaron,
 y los bordes pintados están intactos, ¡por los cuatro lados!
 
 7
-00:00:14,856 --> 00:00:16,572
-Nunca la cortaron. Míralo de cerca.
+00:00:14,856 --> 00:00:16,475
+Nunca la cortaron. Mírala de cerca.
