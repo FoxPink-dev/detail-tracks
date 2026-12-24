@@ -1,1 +1,0 @@
-Audio tracks and thumbnails

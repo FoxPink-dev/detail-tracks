@@ -1,5 +1,0 @@
-Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 1512.59it/s]
-Loading weights:   0%|          | 0/313 [00:00<?, ?it/s]Loading weights:   1%|▏         | 4/313 [00:01<02:04,  2.48it/s]Loading weights:  34%|███▎      | 105/313 [00:01<00:02, 84.03it/s]Loading weights:  51%|█████▏    | 161/313 [00:02<00:01, 92.66it/s]Loading weights:  63%|██████▎   | 197/313 [00:02<00:01, 93.75it/s]Loading weights:  71%|███████   | 223/313 [00:02<00:00, 96.18it/s]Loading weights:  78%|███████▊  | 243/313 [00:03<00:00, 98.03it/s]Loading weights:  83%|████████▎ | 260/313 [00:03<00:00, 97.32it/s]Loading weights:  88%|████████▊ | 275/313 [00:03<00:00, 102.75it/s]Loading weights:  93%|█████████▎| 292/313 [00:03<00:00, 109.27it/s]Loading weights:  98%|█████████▊| 306/313 [00:03<00:00, 103.87it/s]Loading weights: 100%|██████████| 313/313 [00:03<00:00, 85.70it/s] 
-Loading weights:   0%|          | 0/527 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 302/527 [00:00<00:00, 2951.21it/s]Loading weights: 100%|██████████| 527/527 [00:00<00:00, 2463.71it/s]
-ja 143
-SHEND
