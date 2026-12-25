@@ -1,0 +1,23 @@
+1
+00:00:00,050 --> 00:00:01,810
+Mona Lisa'nın başında bir tül var.
+
+2
+00:00:02,599 --> 00:00:05,118
+Alnındaki şu çizgiyi gördün mü? İşte kenarı!
+
+3
+00:00:06,157 --> 00:00:09,012
+Saçının yanında da... tülün içinden göl görünüyor.
+
+4
+00:00:09,883 --> 00:00:11,905
+Yasta diyorlardı. Louvre hayır diyor:
+
+5
+00:00:11,905 --> 00:00:13,709
+kadınlar öyle giyinirdi, o kadar.
+
+6
+00:00:14,557 --> 00:00:15,675
+Artık hep göreceksin.

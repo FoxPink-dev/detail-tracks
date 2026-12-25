@@ -1,0 +1,23 @@
+1
+00:00:00,050 --> 00:00:01,517
+La Gioconda porta un velo.
+
+2
+00:00:02,599 --> 00:00:05,097
+Vedi questa linea sulla fronte? È il bordo!
+
+3
+00:00:06,157 --> 00:00:08,776
+E accanto ai capelli... dal velo traspare il lago.
+
+4
+00:00:09,883 --> 00:00:11,302
+Dicevano che era in lutto.
+
+5
+00:00:11,302 --> 00:00:14,251
+Il Louvre dice di no: le signore lo portavano e basta.
+
+6
+00:00:14,557 --> 00:00:15,800
+Adesso lo vedrai sempre.
