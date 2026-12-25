@@ -1,0 +1,23 @@
+1
+00:00:00,050 --> 00:00:01,778
+Mona Lisa'nın kaşları yok.
+
+2
+00:00:02,545 --> 00:00:04,468
+Ama ikizinin var! İki ince, koyu yay.
+
+3
+00:00:05,755 --> 00:00:08,315
+O kopya, Leonardo'nun kendi atölyesinden çıkma.
+
+4
+00:00:08,434 --> 00:00:09,869
+Peki onunkiler silindi mi?
+
+5
+00:00:09,869 --> 00:00:13,069
+Bir mühendis tabloyu taradı ve boyanmış tek bir kıl buldu.
+
+6
+00:00:13,405 --> 00:00:15,215
+Ona göre gerisi temizlikte gitmiş.
