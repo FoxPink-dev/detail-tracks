@@ -1,0 +1,23 @@
+1
+00:00:00,050 --> 00:00:01,495
+La Joconde porte un voile.
+
+2
+00:00:02,599 --> 00:00:04,790
+Tu vois cette ligne sur son front ? C'est le bord !
+
+3
+00:00:06,157 --> 00:00:08,588
+Et à côté des cheveux... on voit le lac au travers.
+
+4
+00:00:09,883 --> 00:00:12,074
+On la disait en deuil. Le Louvre dit non :
+
+5
+00:00:12,074 --> 00:00:14,214
+les femmes portaient ça, tout simplement.
+
+6
+00:00:14,557 --> 00:00:15,675
+Maintenant, tu ne vois que ça.

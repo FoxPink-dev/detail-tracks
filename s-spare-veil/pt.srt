@@ -1,0 +1,23 @@
+1
+00:00:00,050 --> 00:00:01,745
+A Mona Lisa está usando um véu.
+
+2
+00:00:02,599 --> 00:00:04,972
+Tá vendo essa linha na testa? É a borda dele!
+
+3
+00:00:06,157 --> 00:00:09,342
+E do lado do cabelo... dá pra ver o lago através do tecido.
+
+4
+00:00:09,883 --> 00:00:11,487
+Diziam que ela estava de luto.
+
+5
+00:00:11,487 --> 00:00:14,161
+O Louvre diz que não: as mulheres usavam, só isso.
+
+6
+00:00:14,557 --> 00:00:15,675
+Agora você sempre vai ver.

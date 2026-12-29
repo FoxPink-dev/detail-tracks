@@ -1,0 +1,23 @@
+1
+00:00:00,050 --> 00:00:01,267
+La Mona Lisa lleva un velo.
+
+2
+00:00:02,599 --> 00:00:04,794
+¿Ves esta línea en la frente? ¡Es el borde!
+
+3
+00:00:06,157 --> 00:00:08,645
+Y junto al pelo... se ve el lago a través de la tela.
+
+4
+00:00:09,883 --> 00:00:11,246
+Decían que estaba de luto.
+
+5
+00:00:11,246 --> 00:00:13,972
+El Louvre dice que no: las señoras lo llevaban y ya.
+
+6
+00:00:14,557 --> 00:00:15,687
+Y ya no dejas de verlo.
