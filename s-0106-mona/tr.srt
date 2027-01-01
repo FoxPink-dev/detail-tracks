@@ -1,0 +1,27 @@
+1
+00:00:00,050 --> 00:00:03,127
+Mona Lisa tablosunda bir sandalye var, hem de ona tutunuyor.
+
+2
+00:00:03,248 --> 00:00:05,595
+Ellerinin altına bak. O gördüğün, kolçak.
+
+3
+00:00:05,915 --> 00:00:09,012
+Gerisi karanlıkta kayboluyor. Hadi ışığı biraz açalım.
+
+4
+00:00:09,428 --> 00:00:11,897
+Şimdi daha aşağı bak. Şu soluk kırmızı izler,
+
+5
+00:00:11,897 --> 00:00:14,038
+kolçağı taşıyan ahşap çubuklara uyuyor.
+
+6
+00:00:14,255 --> 00:00:17,461
+Ama sandalyenin ne tarafa baktığına dikkat et. Şu tarafa.
+
+7
+00:00:17,581 --> 00:00:19,366
+O ise dönmüş, sana bakıyor.
